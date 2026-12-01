@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30 14:18:40 UTC",
+  "updated_at_utc": "2026-12-01 21:53:18 UTC",
   "market_regime": "BULL",
   "short_term": [
     {
@@ -52,7 +52,7 @@
       "RR": 1.0,
       "RSI": 64.5,
       "ADX": 16.16,
-      "VolRatio": 2.51
+      "VolRatio": 2.52
     },
     {
       "Ticker": "ENDURANCE.NS",
@@ -132,7 +132,7 @@
       "RR": 1.75,
       "RSI": 54.8,
       "ADX": 42.79,
-      "VolRatio": 3.31
+      "VolRatio": 3.33
     },
     {
       "Ticker": "SHREECEM.NS",
@@ -158,7 +158,7 @@
       "RR": 1.75,
       "RSI": 70.91,
       "ADX": 16.5,
-      "VolRatio": 2.11
+      "VolRatio": 2.12
     },
     {
       "Ticker": "POWERGRID.NS",
@@ -171,7 +171,7 @@
       "RR": 1.75,
       "RSI": 68.38,
       "ADX": 17.9,
-      "VolRatio": 2.25
+      "VolRatio": 2.28
     },
     {
       "Ticker": "BAJAJFINSV.NS",
@@ -197,7 +197,7 @@
       "RR": 1.75,
       "RSI": 63.15,
       "ADX": 40.2,
-      "VolRatio": 1.32
+      "VolRatio": 1.33
     },
     {
       "Ticker": "BEL.NS",
@@ -353,7 +353,7 @@
       "RR": 1.75,
       "RSI": 55.1,
       "ADX": 24.78,
-      "VolRatio": 1.18
+      "VolRatio": 1.2
     },
     {
       "Ticker": "ERIS.NS",
@@ -511,7 +511,7 @@
       "RR": 3.0,
       "RSI": 69.85,
       "ADX": 23.25,
-      "VolRatio": 5.23
+      "VolRatio": 5.24
     },
     {
       "Ticker": "AUROPHARMA.NS",
@@ -602,7 +602,7 @@
       "RR": 3.0,
       "RSI": 69.5,
       "ADX": 22.32,
-      "VolRatio": 0.88
+      "VolRatio": 0.91
     },
     {
       "Ticker": "NAVINFLUOR.NS",
