@@ -1,1 +1,2 @@
 Ticker,Price,Bucket,Decision,Score,Stoploss,Target,RR,RSI,ADX,VolRatio
+SUMICHEM.NS,360.25,SHORT_TERM (<7 days),WATCH,62,335.89,384.61,1.0,56.43,26.81,1.1
