@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-24 10:51:46 UTC",
+  "updated_at_utc": "2026-12-25 11:00:26 UTC",
   "market_regime": "BULL",
   "short_term": [],
   "swing": [
@@ -66,7 +66,7 @@
       "RR": 1.75,
       "RSI": 62.81,
       "ADX": 38.45,
-      "VolRatio": 1.09
+      "VolRatio": 1.08
     },
     {
       "Ticker": "EXIDEIND.NS",
@@ -146,7 +146,7 @@
       "RR": 3.0,
       "RSI": 58.91,
       "ADX": 49.0,
-      "VolRatio": 0.94
+      "VolRatio": 0.93
     },
     {
       "Ticker": "INDUSINDBK.NS",
@@ -159,7 +159,7 @@
       "RR": 3.0,
       "RSI": 62.93,
       "ADX": 34.69,
-      "VolRatio": 1.53
+      "VolRatio": 1.52
     },
     {
       "Ticker": "CYIENT.NS",
@@ -198,7 +198,7 @@
       "RR": 3.0,
       "RSI": 69.66,
       "ADX": 48.4,
-      "VolRatio": 0.43
+      "VolRatio": 0.42
     },
     {
       "Ticker": "ENDURANCE.NS",
@@ -237,7 +237,7 @@
       "RR": 3.0,
       "RSI": 68.68,
       "ADX": 28.81,
-      "VolRatio": 0.85
+      "VolRatio": 0.84
     },
     {
       "Ticker": "CHALET.NS",
@@ -276,7 +276,7 @@
       "RR": 3.0,
       "RSI": 63.94,
       "ADX": 27.31,
-      "VolRatio": 0.22
+      "VolRatio": 0.21
     },
     {
       "Ticker": "BOSCHLTD.NS",
@@ -289,7 +289,7 @@
       "RR": 3.0,
       "RSI": 55.41,
       "ADX": 46.42,
-      "VolRatio": 3.33
+      "VolRatio": 3.32
     },
     {
       "Ticker": "GMMPFAUDLR.NS",
@@ -341,7 +341,7 @@
       "RR": 3.0,
       "RSI": 52.71,
       "ADX": 19.7,
-      "VolRatio": 0.56
+      "VolRatio": 0.55
     },
     {
       "Ticker": "GLENMARK.NS",
@@ -354,7 +354,7 @@
       "RR": 3.0,
       "RSI": 72.04,
       "ADX": 66.77,
-      "VolRatio": 0.3
+      "VolRatio": 0.29
     },
     {
       "Ticker": "APOLLOHOSP.NS",
@@ -367,7 +367,7 @@
       "RR": 3.0,
       "RSI": 60.3,
       "ADX": 43.21,
-      "VolRatio": 0.8
+      "VolRatio": 0.78
     }
   ]
 }
